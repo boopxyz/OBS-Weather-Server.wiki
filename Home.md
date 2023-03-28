@@ -1,0 +1,1 @@
+The wiki is to purely list things such as Event Codes, Valid Formatting Vars, and Other Things
